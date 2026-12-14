@@ -1,0 +1,23 @@
+rss_feeds:
+  - name: BBC World
+    url: https://feeds.bbci.co.uk/news/world/rss.xml
+  - name: Al Jazeera
+    url: https://www.aljazeera.com/xml/rss/all.xml
+  - name: DW News
+    url: https://rss.dw.com/rdf/rss-en-all
+  - name: France 24
+    url: https://www.france24.com/en/rss
+  - name: UN News
+    url: https://news.un.org/feed/subscribe/en/news/all/rss.xml
+
+gdelt_queries:
+  - name: Conflicts and military
+    query: '("armed conflict" OR ceasefire OR military OR missile OR airstrike OR invasion OR troops OR defence)'
+  - name: Diplomacy and state relations
+    query: '(diplomacy OR diplomatic OR summit OR treaty OR negotiations OR sanctions)'
+  - name: Strategic competition
+    query: '("United States" OR China OR Russia OR India OR NATO OR Taiwan OR "South China Sea")'
+  - name: Geoeconomics and energy
+    query: '(tariffs OR sanctions OR "trade restrictions" OR "oil supply" OR "critical minerals" OR "rare earths" OR OPEC)'
+  - name: Maritime and regional security
+    query: '("Red Sea" OR "Strait of Hormuz" OR "Taiwan Strait" OR "Persian Gulf" OR "border clashes")'

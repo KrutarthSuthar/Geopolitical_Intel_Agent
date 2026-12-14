@@ -1,0 +1,36 @@
+agent:
+  timezone: Asia/Kolkata
+  request_timeout_seconds: 18
+  article_workers: 5
+
+ollama:
+  base_url: http://localhost:11434
+  model: qwen3.5:4b
+  timeout_seconds: 240
+  temperature: 0.1
+  num_ctx: 8192
+  num_predict: 500
+
+news:
+  gdelt_enabled: true
+  gdelt_max_records_per_query: 60
+  max_candidates: 55
+  max_to_summarise: 25
+  minimum_article_characters: 450
+  user_agent: GeopoliticalIntelligenceDaily/1.0
+
+report:
+  max_stories: 20
+  min_significance: 4
+  include_methodology_note: true
+
+email:
+  recipient: ""
+  sender_name: Geopolitical Intelligence Daily
+  subject_prefix: "[Geopolitical Intelligence]"
+  smtp_host: smtp.gmail.com
+  smtp_port: 587
+
+storage:
+  database_path: data/geopolitical_news.db
+  dedupe_days: 4
